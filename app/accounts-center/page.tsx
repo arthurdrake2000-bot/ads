@@ -32,7 +32,7 @@ export default function AccountsCenterPage() {
                   Meta Verified: Enhancing Your Professional Identity
                 </h1>
                 <p className="mt-2 text-sm font-semibold text-slate-800">
-                  Strengthen your brand's credibility and demonstrate a clear commitment to professionalism and trust.
+                  Strengthen your brand&apos;s credibility and demonstrate a clear commitment to professionalism and trust.
                 </p>
               </div>
             </div>
