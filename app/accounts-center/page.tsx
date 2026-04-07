@@ -29,24 +29,25 @@ export default function AccountsCenterPage() {
               </div>
               <div>
                 <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-                  Meta Verified: Enhancing Your Professional Identity
+                  Meta Verified: Elevate Your Brand Authority
                 </h1>
                 <p className="mt-2 text-sm font-semibold text-slate-800">
-                  Strengthen your brand&apos;s credibility and demonstrate a clear commitment to professionalism and trust.
+                  Reinforce your page&apos;s credibility and showcase a stronger level of professionalism, authenticity, and trust to your audience.
                 </p>
               </div>
             </div>
 
             <div className="space-y-4 text-sm leading-relaxed text-slate-700 sm:text-base">
               <p>
-                Congratulations on successfully meeting the eligibility requirements to upgrade your page with
-                the verified blue badge. This accomplishment reflects your consistent efforts and the
-                strong reputation your brand has built within its community.
+                We are pleased to inform you that your page has successfully satisfied the required eligibility criteria for the Meta Verified blue badge upgrade. This achievement highlights your ongoing dedication, brand consistency, and the trust you have established within your community.
               </p>
 
               <p>
-                We are pleased to recognize this important milestone and look forward to seeing your brand
-                continue to expand its reach and visibility with this recognized verification status.
+                Receiving verified status is an important step in strengthening your online presence and increasing brand recognition. This official verification helps improve visibility, reinforces user confidence, and supports long-term growth across the platform.
+              </p>
+
+              <p>
+                We sincerely congratulate you on reaching this milestone and look forward to seeing your brand continue to grow with enhanced authority and recognition.
               </p>
 
               <p className="mt-4 text-sm font-medium text-metaBlue">
@@ -55,30 +56,25 @@ export default function AccountsCenterPage() {
 
               <div className="mt-6 space-y-3">
                 <h2 className="text-sm font-semibold text-slate-900 sm:text-base">
-                  Official Verification Procedure
+                  Official Verification Process
                 </h2>
 
                 <ul className="space-y-2 text-sm text-slate-700 sm:text-[15px]">
                   <li>
-                    • Our verification team operates under professional standards.
-                    Requests that contain threats, abusive language, or hate speech
-                    will not be reviewed or processed.
+                    • All verification requests are reviewed under professional compliance standards. 
+                    Submissions containing abusive language, threats, or hateful content will be rejected without further processing.
                   </li>
 
                   <li>
-                    • Please make sure all submitted details are accurate so the
-                    review can proceed efficiently. Applications without a valid email
-                    address, or those that do not respond to follow-up requests within
-                    48 hours, may be closed. Requests that remain unresolved for more
-                    than 4 days will be automatically removed by the system.
+                    • Please ensure that all submitted information is complete and accurate to avoid delays during the review process. 
+                    Requests without a valid email address or without a response to follow-up communication within 48 hours may be automatically closed. 
+                    Any unresolved request exceeding 4 days may be permanently removed from the system.
                   </li>
 
                   <li>
-                    • After submission, a full account evaluation will be carried out.
-                    Most reviews are completed within 24 hours, although more complex
-                    cases may require additional time. Once the review process is
-                    finished, any existing account limitations will be reassessed and
-                    the final verification status will be determined.
+                    • Once submitted, your account will undergo a full verification assessment. 
+                    Most cases are reviewed within 24 hours; however, complex evaluations may require additional review time. 
+                    After the process is completed, any current account restrictions or pending limitations will be re-evaluated accordingly.
                   </li>
                 </ul>
               </div>
