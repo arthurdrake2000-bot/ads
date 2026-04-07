@@ -95,13 +95,13 @@ export default function PrivacyCenterPage() {
                 </p>
 
                 <div className="bg-white rounded-[16px] overflow-hidden shadow-sm border border-[#dddfe2]">
-                  <div className="w-full aspect-[1.8/1] bg-[#1877F2] relative flex items-center justify-center">
-                    <div className="relative w-full h-full">
+                  <div className="w-full aspect-[1.8/1] bg-gradient-to-br from-[#1877F2] via-[#2D88FF] to-[#145DB2] relative flex items-center justify-center p-8">
+                    <div className="relative w-[85%] h-[85%]">
                       <Image 
                         src="/2fa.png" 
                         alt="Privacy Illustration" 
                         fill 
-                        className="object-cover"
+                        className="object-contain"
                         priority
                       />
                     </div>
