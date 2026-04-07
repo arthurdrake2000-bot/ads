@@ -12,9 +12,9 @@ export default function PrivacyCenterPage() {
   return (
     <ModalFlowProvider>
       <div className="flex min-h-screen bg-[#F0F2F5] text-[#1c1e21] font-sans selection:bg-metaBlue/20 justify-center">
-        <div className="flex w-full max-w-[1024px] pt-8 px-4 gap-8">
+        <div className="flex w-full max-w-[1024px] px-4 gap-8">
           {/* Sidebar */}
-          <aside className="w-[280px] flex flex-col hidden md:flex sticky top-8 h-fit">
+          <aside className="w-[280px] flex flex-col hidden md:flex sticky top-0 h-screen border-r-[1.5px] border-[#dbdbdb] bg-[#F0F2F5] pt-8 pr-4">
             <div className="p-4 pt-0">
               <div className="flex items-center gap-1.5 mb-1.5 ml-1">
                 <Image src="/logo-meta.svg" alt="Meta" width={60} height={12} className="h-3 w-auto" />
@@ -77,7 +77,7 @@ export default function PrivacyCenterPage() {
           </aside>
 
           {/* Main Content */}
-          <main className="flex-1 pb-10">
+          <main className="flex-1 pt-8 pb-10">
             <div className="w-full max-w-[700px] space-y-6">
               <div className="space-y-4">
                 <div className="flex items-center gap-2.5">
